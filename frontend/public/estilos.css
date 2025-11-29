@@ -1,0 +1,50 @@
+body{font-family:Arial,Helvetica,sans-serif;background:#f6f7fb;color:#222}
+.container{max-width:900px;margin:24px auto;padding:12px;background:#fff;border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,0.05)}
+/* Login specific */
+.login-wrapper{min-height:70vh;display:flex;align-items:center;justify-content:center;padding:40px 16px}
+.login-card{width:100%;max-width:420px;background:#fff;padding:28px;border-radius:10px;box-shadow:0 8px 20px rgba(20,30,60,0.08);}
+.login-header{margin-bottom:8px}
+.login-title{margin:0;font-size:20px;color:#0b4da2}
+.login-sub{margin:6px 0 14px;color:#6b7c93;font-size:13px}
+form label{display:block;font-size:13px;color:#34495e;margin-top:6px}
+form input{display:block;width:100%;padding:10px 12px;margin:6px 0 12px;border:1px solid #e6eaf0;border-radius:8px;background:#fbfdff}
+form input:focus{outline:none;border-color:#7aa7ff;box-shadow:0 6px 18px rgba(65,120,240,0.06)}
+.actions{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
+button.primary{background:#1976d2;color:#fff;padding:10px 14px;border-radius:8px;border:none}
+.small{font-size:12px;margin-top:10px}
+.muted{color:#6b7c93}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 24px;border-bottom:1px solid #edf0f5;background:linear-gradient(180deg,#fff,#fbfdff)}
+.user-area{display:flex;gap:12px;align-items:center}
+.user-label{font-size:14px;color:#333}
+.logout-btn{text-decoration:none;padding:6px 10px;background:#f5f5f7;border:1px solid #e0e0e5;border-radius:6px;color:#333;font-size:13px}
+.logout-btn:hover{background:#eee}
+ .title-area h1{margin:0;font-size:22px}
+ .subtitle{margin:2px 0 0;color:#1976d2;font-size:30px;padding:8px}
+form input, form select{display:block;width:100%;padding:8px;margin:6px 0 12px;border:1px solid #ddd;border-radius:4px}
+.actions{display:flex;gap:8px;justify-content:flex-end}
+button{padding:8px 12px;border:none;border-radius:6px;background:#1976d2;color:#fff;cursor:pointer}
+button.secondary{background:#777;color:#fff}
+button.primary{background:#1976d2}
+
+/* Add button (always insert) */
+.add-btn{background:#175f2d;border-radius:6px;color:#fff;padding:8px 12px;border:none;cursor:pointer;margin-right:8px}
+.add-btn:hover{background:#154f26}
+
+/* small action buttons inside table */
+td button.edit, td button.del{padding:6px 8px;border-radius:4px;font-size:13px}
+td button.edit{background:#4caf50;margin-right:6px}
+td button.del{background:#e53935}
+td button.edit, td button.del{color:#fff;border:none}
+
+/* Keep action buttons on the same row and spaced */
+td{vertical-align:middle}
+td .edit, td .del{display:inline-block;margin-right:8px}
+td:last-child{white-space:nowrap}
+/* ensure edit/delete in table are visually distinct but compact */
+td button.edit{padding:6px 10px}
+td button.del{padding:6px 10px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:8px;border-bottom:1px solid #eee;text-align:left}
+.error{color:#9c2b2b;background:#ffebe9;padding:8px;border-radius:4px;margin-bottom:8px}
+/* success message */
+.success{color:#155724;background:#e6ffed;padding:8px;border-radius:4px;margin-bottom:8px}

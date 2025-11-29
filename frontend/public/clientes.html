@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Clientes - CRUD</title>
+  <link rel="stylesheet" href="/estilos.css">
+  <script defer src="/crud.js"></script>
+</head>
+<body>
+  <header>
+    <div class="title-area">
+      <h1>Clientes</h1>
+      
+    </div>
+    <div class="user-area">
+      <span class="user-label">Usuario: <strong id="usuario-name"></strong></span>
+      <a class="logout-btn" href="/logout">Salir</a>
+    </div>
+  </header>
+
+  <section class="container">
+    <div id="msg" class="error" style="display:none"></div>
+    <form id="form-cliente">
+      <input type="hidden" id="id_clientes" name="id_clientes" />
+      <label>DNI/RUC*</label>
+      <input name="dni_ruc" required />
+      <label>Nombre completo*</label>
+      <input name="nombre_completo" required />
+      <label>Teléfono</label>
+      <input name="telefono" />
+      <label>Correo</label>
+      <input name="correo" />
+      <label>Dirección</label>
+      <input name="direccion" />
+      <label>Estado</label>
+      <select name="estado">
+        <option>Activo</option>
+        <option>Inactivo</option>
+      </select>
+      <div class="actions">
+        <button type="button" id="agregar" class="add-btn">Agregar</button>
+        <button type="submit" class="primary">Guardar</button>
+        <button type="button" id="cancel" class="secondary">Cancelar</button>
+      </div>
+    </form>
+
+    <hr />
+
+    <table id="tabla-clientes">
+      <p class="subtitle"><strong>Listado de clientes</strong></p>
+      <thead>
+        <tr><th>ID</th><th>DNI/RUC</th><th>Nombre completo</th><th>Teléfono</th><th>Correo</th><th>Dirección</th><th>Estado</th><th>Acciones</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+</body>
+</html>
